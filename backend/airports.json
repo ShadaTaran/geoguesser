@@ -1,0 +1,38 @@
+[
+  {
+    "id": "6523",
+    "name": "Total RF Heliport",
+    "latitude_deg": "40.070985",
+    "longitude_deg": "-74.933689",
+    "iso_country": "US",
+    "municipality": "Bensalem",
+    "iata_code": null
+  },
+  {
+    "id": "323361",
+    "name": "Aero B Ranch Airport",
+    "latitude_deg": "38.704022",
+    "longitude_deg": "-101.473911",
+    "iso_country": "US",
+    "municipality": "Leoti",
+    "iata_code": null
+  },
+  {
+    "id": "6524",
+    "name": "Lowell Field",
+    "latitude_deg": "59.947733",
+    "longitude_deg": "-151.692524",
+    "iso_country": "US",
+    "municipality": "Anchor Point",
+    "iata_code": null
+  },
+  {
+    "id": "6525",
+    "name": "Epps Airpark",
+    "latitude_deg": "34.86479949951172",
+    "longitude_deg": "-86.77030181884766",
+    "iso_country": "US",
+    "municipality": "Harvest",
+    "iata_code": null
+  }
+]
